@@ -4,3 +4,4 @@ id,fecha,tipo,grupo,concepto,detalle,moneda,monto,usd,cop
 3,2026-11-12,gasto,Programa,Abono para separar el cupo,Pago a SEI,COP,1200000,363.96,1200000
 4,2026-11-12,ahorro,Ahorro,Ahorro,Ahorro en dólares,USD,60,60,197824
 5,2026-11-20,ahorro,Ahorro,Ahorro,Ahorro en dólares,USD,57.3,57.3,195685
+6,2026-12-01,gasto,Préstamo,Vuelos,,COP,1450000,414.79,1450000
